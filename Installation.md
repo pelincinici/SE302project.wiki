@@ -32,7 +32,7 @@ cd SE302project
 sh mvnw javafx:run
 ```
 
-Write `sh` at the start on macOS and Linux, because `mvnw` is not marked as executable in the repository.
+If `./mvnw` says "permission denied", write `sh` at the start as above.
 
 The first start takes a few minutes, because Maven and JavaFX are downloaded.
 To run the tests: `.\mvnw.cmd test` (Windows) or `sh mvnw test` (macOS / Linux).
