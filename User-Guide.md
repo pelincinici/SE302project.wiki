@@ -2,6 +2,8 @@
 
 The same guide is inside the program: **Help > User Guide** (F1), in English and Turkish.
 
+![Help window](images/help_window.png)
+
 ## 1. Import the files
 
 File > Import Files (Ctrl+O). Choose the classroom file and the course attendance file and select Import Files.
