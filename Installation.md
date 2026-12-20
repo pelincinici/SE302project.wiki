@@ -2,15 +2,15 @@
 
 ## With the setup file (Windows)
 
-1. Open the [Releases](https://github.com/pelincinici/SE302project/releases) page and download the setup file of the latest version.
-2. Double-click the file and follow the steps.
-3. Start the program from the Start menu: **Exam Scheduling System**.
+1. Open the [Release v1.0](https://github.com/pelincinici/SE302project/releases/tag/v1.0) page and download **Exam.Scheduling.System-1.0.exe** (about 33 MB).
+2. Double-click the file and follow the steps. Administrator rights are not needed.
+3. Start the program from the Start menu or the desktop: **Exam Scheduling System**.
 
 The setup file has its own Java inside, so you do not need to install anything else. The program works without the Internet.
 
-The setup file is for Windows, because the program is a Windows desktop application (NFR-2). On macOS or Linux, run the program from the source code (below).
+To remove the program: Settings > Apps > Exam Scheduling System > Uninstall.
 
-> The setup file comes with version 1.0 (week 7). Until then, use the steps below.
+The setup file is for Windows, because the program is a Windows desktop application (NFR-2). On macOS or Linux, run the program from the source code (below).
 
 ## From the source code
 

@@ -14,10 +14,12 @@ SE302 Principles of Software Engineering, Section 2, Team 1 (2026).
 - Keeps the student rules: no student has exams in two back-to-back slots, and no student has more than 2 exams in a day.
 - Splits a crowded course over more than one classroom when no single classroom is big enough.
 - Lets you enter an exam that does not fit a slot (for example a 3-hour exam) by hand. It stays fixed.
-- If not every course fits, it lists those courses and tells you how many days are enough.
-- Shows the schedule by classroom, by student, by course and by day, with real dates and times.
+- If not every course fits, it lists those courses and tells you how many days, or how many slots a day, are enough.
+- Shows the schedule by classroom, by student, by course and by day, with real dates and times. Selecting an exam shows its students.
 - Exports the schedule as a CSV file that opens in Excel.
 - Works in English and Turkish, and has a user guide inside (Help > User Guide, F1).
+
+**Download:** [Release v1.0](https://github.com/pelincinici/SE302project/releases/tag/v1.0) (Windows setup file and source code).
 
 ## Pages
 

@@ -7,7 +7,9 @@ The same guide is inside the program: **Help > User Guide** (F1), in English and
 ## 1. Import the files
 
 File > Import Files (Ctrl+O). Choose the classroom file and the course attendance file and select Import Files.
-Each file gets a result line, for example "✓ 10 classrooms read (400 seats)". If a line is wrong, the window shows the file name, the line number and the problem, and stays open. Fix the file and select Import Files again.
+Each file gets a result line, for example "✓ 12 classrooms read (755 seats)". If a line is wrong, the window shows the file name, the line number and the problem, and stays open. Fix the file and select Import Files again. The messages are in the language of the program.
+
+![Import Files](images/import_files.png)
 
 After you change a file, select File > Reload Files (Ctrl+R).
 
@@ -61,16 +63,22 @@ Select **Create Schedule**. It takes at most about 2 seconds. Every schedule kee
 - no student has more than 2 exams in a day,
 - a classroom has one exam at a time, and every student has a seat.
 
-If not every course can be placed, the program lists the courses and suggests a number of days. Select "Use N days and create again" to try with a longer exam period.
+If not every course can be placed, the program lists the courses and suggests a number of days. If it helps, it also suggests more slots a day with the same number of days (the new slots come after the last one and never pass midnight). Select "Use N days and create again" or "Use N slots a day and create again".
+
+![No solution](images/no_solution.png)
+
+With the sample files, only more days help: every two sample courses share a student, and a student can have at most 2 exams a day.
 
 ## 5. Look at the result
 
 | | |
 |---|---|
 | ![Student View](images/student_view.png) | ![Course View](images/course_view.png) |
-| **Student View**: type a student ID and select Search | **Course View**: all courses or one course |
+| **Student View**: all students on the left; type any part of an ID to filter the list, then select a student | **Course View**: select a course to see its students (for a split exam, with their classroom) |
 | ![Day View](images/day_view.png) | ![Classroom View](images/classroom_view.png) |
-| **Day View**: the exams of one day | **Classroom View**: the exams of one classroom |
+| **Day View**: the exams of one day, manual exams in their place | **Classroom View**: select an exam to see the students in this classroom |
+
+Student lists are sorted from the smallest ID to the largest. In a split exam, the students with the smallest IDs go to the first classroom.
 
 ## 6. Export
 
@@ -81,6 +89,10 @@ Course;Students;Date;Day;Start;End;Classrooms;Manual
 SE302;52;2026-11-09;Monday;09:00;11:00;M302+M303;no
 CE215;95;2026-11-10;Tuesday;09:30;12:30;C104;yes
 ```
+
+If the file is still open in Excel, it cannot be saved. The program says so; close the file and export again, or choose another name.
+
+![File open in Excel](images/export_file_open.png)
 
 ## Language
 
